@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Websites for Local Businesses | Freelance Web Designer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0f19;
+      color: white;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      position: absolute;
+      width: 100%;
+      top: 0;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-button {
+      background: white;
+      color: #0b0f19;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 8% 80px;
+      background:
+        radial-gradient(circle at 80% 30%, #263b72 0, transparent 35%),
+        #0b0f19;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #475579;
+      border-radius: 50px;
+      color: #b9c7ff;
+      margin-bottom: 25px;
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: clamp(45px, 7vw, 80px);
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #829cff;
+    }
+
+    .hero p {
+      color: #b7bdca;
+      font-size: 20px;
+      max-width: 650px;
+      margin-bottom: 35px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .primary {
+      background: #829cff;
+      color: #08101f;
+    }
+
+    .secondary {
+      border: 1px solid #3b465f;
+      color: white;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 90px 8%;
+    }
+
+    .section-title {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .section-text {
+      color: #aeb5c4;
+      max-width: 650px;
+      margin-bottom: 45px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #121827;
+      border: 1px solid #202a3e;
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #9fa8ba;
+    }
+
+    .about {
+      background: #101624;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #aeb5c4;
+      max-width: 550px;
+      margin: 15px auto 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #737c8e;
+      border-top: 1px solid #20283a;
+    }
+
+    @media (max-width: 750px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        padding: 20px;
+      }
+
+      .hero,
+      section {
+        padding-left: 6%;
+        padding-right: 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">YourName.Web</div>
+
+    <!-- Replace with your safe business contact method -->
+    <a href="#contact" class="nav-button">Contact Me</a>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+
+        <div class="tag">16-year-old freelance web designer</div>
+
+        <h1>
+          Helping businesses<br>
+          <span>get online.</span>
+        </h1>
+
+        <p>
+          I'm a young freelance web designer who creates modern,
+          professional websites for businesses that don't have one yet.
+          Simple, affordable and built to help your business look its best online.
+        </p>
+
+        <div class="buttons">
+          <a href="#contact" class="button primary">Get Your Website</a>
+          <a href="#services" class="button secondary">What I Do</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section id="services">
+
+      <h2 class="section-title">What I can do</h2>
+
+      <p class="section-text">
+        Whether you're a local business, startup or self-employed,
+        I can create a website that gives your customers somewhere
+        professional to find you online.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>🌐 Business Websites</h3>
+          <p>
+            Professional websites designed around your business,
+            services and customers.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>📱 Mobile Friendly</h3>
+          <p>
+            Your website will look great on phones, tablets and computers.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>⚡ Modern Design</h3>
+          <p>
+            Clean, modern layouts designed to make your business
+            stand out from the competition.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="about">
+
+      <h2 class="section-title">Why work with me?</h2>
+
+      <p class="section-text">
+        I'm building my freelance business by helping businesses that
+        currently don't have a website. Because I'm starting out,
+        I can offer a more personal service and work directly with you
+        to create something that fits your business.
+      </p>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+      <h2 class="section-title">Need a website?</h2>
+
+      <p>
+        If your business doesn't have a website yet, let's talk about
+        what you need and see what we can build.
+      </p>
+
+      <!-- Replace this with a safe business email/contact method -->
+      <a href="mailto:YOUR-EMAIL@example.com" class="button primary">
+        Contact Me
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    © 2026 YourName.Web · Freelance Web Design
+  </footer>
+
+</body>
+</html>
